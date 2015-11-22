@@ -1,4 +1,4 @@
-This Angular JS web site can be used to monitor remote Active MQ servers. It displays basically the same information as the old ActiveMQ console written in JSP but using more modern technologies. It does not have to be hosted on the same server as the Active MQ broker.
+This Angular JS web site can be used to monitor remote ActiveMQ servers. It displays basically the same information as the old ActiveMQ console written in JSP but using more modern technologies. It does not have to be hosted on the same server as the Active MQ broker.
 
 Simply deploy the AMQC folder in a running web site, and browse the index.html file from any recent web browser.
 
