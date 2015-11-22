@@ -2,7 +2,7 @@ This Angular JS web site can be used to monitor remote Active MQ servers. It dis
 
 Simply deploy the AMQC folder in a running web site, and browse the index.html file from any recent web browser.
 
-It should work with the recent releases of Active MQ (Without authentication). It uses the Jolokia API in order to retrieve the broker information and stomp on a web socket to connect a client to the broker.
+It should work with the recent releases of Active MQ (Without authentication for the moment). It uses the Jolokia API in order to retrieve the broker information and stomp on a web socket to connect a client to the broker. It should work with a pristine ActiveMQ installation.
 
 To be done:
 
