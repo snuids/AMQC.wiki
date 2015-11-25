@@ -9,3 +9,4 @@ To be done:
  * Add the missing functions such as create a queue, a durable consumer
  * Add the basic http authentication option
 
+Live Version:[http://www.pi2s.be/AMQC/ ](http://www.pi2s.be/AMQC/) Courtesy of PI2S.
