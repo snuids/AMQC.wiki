@@ -1,4 +1,4 @@
-This Angular JS web site can be used to monitor remote ActiveMQ servers. It displays basically the same information as the old ActiveMQ console written in JSP but using more modern technologies. It does not have to be hosted on the same server as the Active MQ broker.
+This Angular JS web site can be used to monitor remote [ActiveMQ](https://github.com/apache/activemq) servers. It displays basically the same information as the old ActiveMQ console written in JSP but using more modern technologies. It does not have to be hosted on the same server as the Active MQ broker.
 
 It uses the Jolokia API in order to retrieve the broker information and the stomp protocol (Using this stomp library:[stomp-websocket](https://github.com/jmesnil/stomp-websocket)) on a web socket to connect a client to the broker. It should work with a pristine ActiveMQ installation.
 
