@@ -1,13 +1,15 @@
 This Angular JS web site can be used to monitor remote ActiveMQ servers. It displays basically the same information as the old ActiveMQ console written in JSP but using more modern technologies. It does not have to be hosted on the same server as the Active MQ broker.
 
-Installation:
+It uses the Jolokia API in order to retrieve the broker information and the stomp protocol on a web socket to connect a client to the broker. It should work with a pristine ActiveMQ installation.
+
+# Installation:
 Simply deploy the AMQC folder in a running web site, and browse the index.html file from any recent web browser. A better way to do it is to simple copy this project directly in the ActiveMQ webapps folder and to access it via the following URL: http://BROKER_IP/8161/AMQC/index.html
 
 It should work with the recent releases of Active MQ. 
 
-It uses the Jolokia API in order to retrieve the broker information and stomp on a web socket to connect a client to the broker. It should work with a pristine ActiveMQ installation.
 
-CORS limitations:
+
+# CORS limitations:
 If the ActiveMQ is protected by a password. The CORS handshake will fail on recent browsers because the Jetty web server hosting the ActiveMQ API is not CORS compliant. You can bypass this by disabling the CORS test in the browser or by tuning Jetty configuration in order to allow it.
 
 
