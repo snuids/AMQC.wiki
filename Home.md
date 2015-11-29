@@ -26,3 +26,14 @@ Live Version:[http://www.pi2s.be/AMQC/ ](http://www.pi2s.be/AMQC/) Courtesy of P
 
 ## Internal Stomp Client
 ![](http://www.pi2s.be/AMQCAD/Screen4.jpg)
+
+# URI parameters:
+* login
+* password
+* brokerip
+* brokerport
+* brokername
+* autologin (Used to bypass the login screen)
+
+## Example:
+`login=admin&password=admin&brokerip=127.0.0.1&brokerport=8161&brokername=localhost&autologin=true`
