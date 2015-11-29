@@ -24,5 +24,5 @@ Live Version:[http://www.pi2s.be/AMQC/ ](http://www.pi2s.be/AMQC/) Courtesy of P
 ## Queue Grapher
 ![](http://www.pi2s.be/AMQCAD/Screen3.jpg)
 
-## Internam Client
+## Internal Stomp Client
 ![](http://www.pi2s.be/AMQCAD/Screen4.jpg)
