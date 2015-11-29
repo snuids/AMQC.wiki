@@ -2,6 +2,8 @@ This Angular JS web site can be used to monitor remote [ActiveMQ](https://github
 
 It uses the Jolokia API in order to retrieve the broker information and the stomp protocol (Using this stomp library:[stomp-websocket](https://github.com/jmesnil/stomp-websocket)) on a web socket to connect a client to the broker. It should work with a pristine ActiveMQ installation.
 
+![](http://www.pi2s.be/AMQCAD/Screen2.jpg)
+
 # Installation:
 Simply deploy the AMQC folder in a running web site, and browse the index.html file from any recent web browser. A better way to do it is to copy this project directly in the ActiveMQ webapps folder and to access it via the following URL: http://BROKER_IP:8161/AMQC/index.html
 
@@ -14,3 +16,9 @@ If the ActiveMQ is protected by a password. The CORS handshake will fail on rece
 
 
 Live Version:[http://www.pi2s.be/AMQC/ ](http://www.pi2s.be/AMQC/) Courtesy of PI2S.
+
+# Screenshots:
+
+![](http://www.pi2s.be/AMQCAD/Screen1.jpg)
+![](http://www.pi2s.be/AMQCAD/Screen3.jpg)
+![](http://www.pi2s.be/AMQCAD/Screen4.jpg)
