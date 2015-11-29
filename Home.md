@@ -18,7 +18,11 @@ If the ActiveMQ is protected by a password. The CORS handshake will fail on rece
 Live Version:[http://www.pi2s.be/AMQC/ ](http://www.pi2s.be/AMQC/) Courtesy of PI2S.
 
 # Screenshots:
-
+## Login Window 
 ![](http://www.pi2s.be/AMQCAD/Screen1.jpg)
+
+## Queue Grapher
 ![](http://www.pi2s.be/AMQCAD/Screen3.jpg)
+
+## Internam Client
 ![](http://www.pi2s.be/AMQCAD/Screen4.jpg)
