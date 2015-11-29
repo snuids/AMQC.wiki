@@ -36,4 +36,4 @@ Live Version:[http://www.pi2s.be/AMQC/ ](http://www.pi2s.be/AMQC/) Courtesy of P
 * autologin (Used to bypass the login screen)
 
 ## Example:
-`http://127.0.0.1:8161/AMQC/index.html?login=admin&password=admin&brokerip=127.0.0.1&brokerport=8161&brokername=localhost&autologin=true`
+`http://127.0.0.1:8161/AMQC/index.html?brokerip=127.0.0.1&brokerport=8161&brokername=localhost&autologin=true`
