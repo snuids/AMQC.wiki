@@ -16,7 +16,7 @@ If the ActiveMQ is protected by a password. The CORS handshake will fail on rece
 
 
 # Active MQ 5.13
-The Active MQ 5.13 version broke the compatibility with web sockets opened via Chrome or Safari (Probably caused by the update to jetty 9). However, the internal stomp client still works correctly with Firefox.
+The Active MQ 5.13 version broke the compatibility with web sockets opened via Chrome, IE 11 or Safari (Probably caused by the update to jetty 9). However, the internal stomp client still works correctly with Firefox.
 
 Live Version:[http://www.pi2s.be/AMQC/ ](http://www.pi2s.be/AMQC/) Courtesy of PI2S.
 
