@@ -15,6 +15,9 @@ It should work with the recent releases of Active MQ.
 If the ActiveMQ is protected by a password. The CORS handshake will fail on recent browsers because the Jetty web server hosting the ActiveMQ API is not CORS compliant out of the box. You can bypass this by disabling the CORS test in the browser or by tuning Jetty configuration in order to allow it.
 
 
+# Active MQ 5.13
+The Active MQ 5.13 version broke the compatibility with web sockets opened via Chrome or Safari (Probably caused by the update to jetty 9). However, the internal stomp client still works correctly with Firefox.
+
 Live Version:[http://www.pi2s.be/AMQC/ ](http://www.pi2s.be/AMQC/) Courtesy of PI2S.
 
 # Screenshots:
