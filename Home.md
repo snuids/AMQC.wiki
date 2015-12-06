@@ -30,6 +30,9 @@ Live Version:[http://www.pi2s.be/AMQC/ ](http://www.pi2s.be/AMQC/) Courtesy of P
 ## Internal Stomp Client
 ![](http://www.pi2s.be/AMQCAD/Screen4.jpg)
 
+## v0.79 Broker Statistics
+![](http://www.pi2s.be/AMQCAD/Screen5.jpg)
+
 # URI parameters:
 * login
 * password
