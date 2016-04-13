@@ -47,4 +47,8 @@ Live Version:[http://www.pi2s.be/AMQC/ ](http://www.pi2s.be/AMQC/) Courtesy of P
 ## Docker 
 There is a docker (snuids/activemq-amqcmonitoring) image that includes ActiveMQ and AMQC. The image is based on the webcenter/activemq image (https://hub.docker.com/r/webcenter/activemq/). 
 
-More info here: https://hub.docker.com/r/snuids/activemq-amqcmonitoring/ 
+More info here: https://hub.docker.com/r/snuids/activemq-amqcmonitoring/
+
+## Login into the Docker Image on the mac
+![](http://www.pi2s.be/AMQCAD/docker.jpg)
+Note that the address in the login window matches the url IP. The default user/password is admin/admin see the base image (webcenter/activemq) for more details on how to configure ActiveMQ.
