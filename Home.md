@@ -9,6 +9,9 @@ Simply deploy the AMQC folder in a running web site, and browse the index.html f
 
 It should work with the recent releases of Active MQ. 
 
+
+More example here: [https://pi2s.wordpress.com/]
+
 [https://pi2s.wordpress.com/]
 
 
