@@ -9,6 +9,7 @@ Simply deploy the AMQC folder in a running web site, and browse the index.html f
 
 It should work with the recent releases of Active MQ. 
 
+[https://pi2s.wordpress.com/]
 
 
 # CORS limitations:
