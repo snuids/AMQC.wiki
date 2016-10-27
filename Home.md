@@ -54,4 +54,4 @@ More info here: https://hub.docker.com/r/snuids/activemq-amqcmonitoring/
 ![](http://www.pi2s.be/AMQCAD/docker.jpg)
 Note that the address in the login window matches the url IP. The default user/password is admin/admin see the base image (webcenter/activemq) for more details on how to configure ActiveMQ.
 
-Get more examples and fun mby following our blog here: [https://pi2s.wordpress.com/]
+Get more examples and fun by following our blog here: [https://pi2s.wordpress.com/]
