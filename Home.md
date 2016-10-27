@@ -10,11 +10,6 @@ Simply deploy the AMQC folder in a running web site, and browse the index.html f
 It should work with the recent releases of Active MQ. 
 
 
-More example here: [https://pi2s.wordpress.com/]
-
-[https://pi2s.wordpress.com/]
-
-
 # CORS limitations:
 If the ActiveMQ is protected by a password. The CORS handshake will fail on recent browsers because the Jetty web server hosting the ActiveMQ API is not CORS compliant out of the box. You can bypass this by disabling the CORS test in the browser or by tuning Jetty configuration in order to allow it.
 
@@ -58,3 +53,5 @@ More info here: https://hub.docker.com/r/snuids/activemq-amqcmonitoring/
 ## Login into the Docker Image on the mac
 ![](http://www.pi2s.be/AMQCAD/docker.jpg)
 Note that the address in the login window matches the url IP. The default user/password is admin/admin see the base image (webcenter/activemq) for more details on how to configure ActiveMQ.
+
+Get more examples and fun mby following our blog here: [https://pi2s.wordpress.com/]
